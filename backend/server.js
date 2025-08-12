@@ -13,7 +13,7 @@ const app = express();
 app.use(cors());
 app.use(express.json({ limit: "5mb" }));
 
-const MONGO = process.env.MONGO_URI || "mongodb+srv://aishi7:QAZwsx123%23%24@cluster0.ivyt244.mongodb.net/AI-Bot?retryWrites=true&w=majority&appName=Cluster0";
+const MONGO = process.env.MONGO_URI || "mongodb+srv://<db_username>:<db_pwd>@cluster0.ivyt244.mongodb.net/AI-Bot?retryWrites=true&w=majority&appName=Cluster0";
 mongoose.connect(MONGO)
   .then(()=>console.log("✅ MongoDB connected"))
   .catch(err=>console.error("MongoDB connection error:", err));
