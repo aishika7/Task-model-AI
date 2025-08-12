@@ -49,7 +49,7 @@ Include: a warm greeting, the list of tasks as bullet points, and a short motiva
 
     const summary =
       aiData?.candidates?.[0]?.content?.text?.trim() ||
-      "No tasks for today 🎉";
+      "Summary not processed yet...";
 
     res.json({ summary, tasks });
   } catch (err) {
